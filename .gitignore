@@ -1,0 +1,4 @@
+assets/
+.bake/
+node_modules/
+__pycache__/
